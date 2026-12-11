@@ -28,7 +28,7 @@
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 var(--font-body); overflow-x: clip; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
 a { color: var(--accent); }
 a:focus-visible, .btn:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
 
@@ -77,7 +77,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--hot); outline-off
 .facts { display: flex; flex-wrap: wrap; gap: 28px; margin: 36px 0 0; padding: 0; list-style: none; }
 .facts b { display: block; font: 700 24px/1.1 var(--font-display); }
 .facts span { color: var(--muted); font-size: 14px; }
-.hero-pic img { display: block; width: 100%; max-width: 420px; margin-left: auto; border-radius: 18px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
+.hero-pic img { display: block; width: 100%; height: auto; max-width: 420px; margin-left: auto; border-radius: 18px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
 
 /* sections */
 .sec { padding-block: 72px; }
